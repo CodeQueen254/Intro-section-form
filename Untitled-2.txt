@@ -1,0 +1,18 @@
+const form = document.getElementById("my-form");       
+    const submitBtn = document.getElementById("form-btn");
+                    isValid = false;         
+                     function validateForm(){ let firstNamer= document.getElementById("f_name");           
+                          lastNamer = document.getElementById("l_name");             
+                          let emailer = document.getElementById("e_mail");             
+                            let passworder = document.getElementById=("p_word");   
+                                   let f_name_error = document.getElementById("name-error");
+ let l_name_error = document.getElementById("lastNameError");
+  let password_error = document.getElementById("passwordError");
+  let email_error = document.getElementById("emailError");        
+if(firstNamer==""){f_name_error.textContent=("first Name cannot be empty!"); isValid = false; }                  
+ if (lastNamer ==""){l_name_error.textContent=("Last Name cannot be empty!"); isValid = false}
+if(emailer =="" || !emailer.includes("@") || !emailer.includes(".")){email_error.textContent = ("Looks like this is not an email"); 
+emailer.textContent =("email@example.com")  isValid = false}; 
+   if (passworder = ""){password_error.textContent = "Password cannot be empty"}; 
+   else(passworder.length < 8)
+    { password_error.textContent = "Password should not be less than 8 characters"}; isValid = false} 

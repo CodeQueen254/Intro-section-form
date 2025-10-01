@@ -1,0 +1,352 @@
+::before
+::after
+{
+    box-sizing:border-box;
+    margin:none;
+}
+:root{
+   --primary-color:hsl(154, 59%, 51%);
+   --secondary-color:hsl(154, 59%, 51%);
+    --Acent-color:hsl(248, 32%, 49%);
+    --neutral-color:hsl(249, 10%, 26%) ;
+    --tetiary-color:hsl(246, 25%, 77%);
+}
+
+html,body{
+    margin:0px;
+    background-image:url(images/bg-intro-desktop.png);
+    background-color:hsl(0, 100%, 74%);
+    font-family:poppins,sans-serif;
+    min-height: 100vh;
+    width: 100%;
+    box-sizing: border-box;
+}
+section{
+    display:flex;
+    flex-direction:row;
+    padding-block:3em;
+    justify-content:space-around;
+    flex-wrap: wrap;
+    width: 100%;
+    box-sizing: border-box;
+}
+section > .description{
+        padding-inline-start:6em;
+        padding-inline-end:3em;
+        padding-block-start:4em;
+        min-width: 280px;
+        max-width: 600px;
+        box-sizing: border-box;
+}
+.description > h1{
+    font-size: 3em;
+    line-height: 60px;
+}
+.description > h4{
+    font-weight: 300;
+    word-spacing:3px ;
+    letter-spacing: 1px;
+    line-height: 20px;
+    display:flex;
+}
+h1, h4{
+    color:white;
+   font-family:poppins,sans-serif;
+}
+h4{
+font-size:12px;
+display:flex;
+}
+section > .form{
+    padding-inline-end:7em;
+    padding-inline-start:2em;
+    min-width: 280px;
+    max-width: 600px;
+    box-sizing: border-box;
+}
+form{
+background-color:white;
+border-radius:10px;
+width:100%;
+max-width: 480px;
+height:auto;
+padding:2em 1em;
+/* box-shadow:0px 6px 0px rgb(15, 15, 15); */
+box-shadow: 0px 2px 6px rgba(0,0,0,0.8);
+backdrop-filter: blur(10px);
+}
+form > .lastName, .emailAddress, .password{
+padding-block:0.8em;
+}
+
+form > .firstName > input,
+form > .lastName > input,
+form > .emailAddress > input,
+form > .password > input,
+form > .firstName > input {
+    width: 100%;
+    min-width: 0;
+    height: 3em;
+    border-radius: 5px;
+    border: 1px solid hsl(246, 25%, 77%);
+    margin-bottom: 1em;
+    padding-inline-start: 1em;
+    color: black;
+    font-weight: 500;
+    box-sizing: border-box;
+}
+form > .firstName{
+    padding-block-end:1em;
+}
+
+form > .btn > button{
+    background-color: hsl(154, 59%, 51%);
+    padding:0.8em;
+    border-radius:5px;
+    border-style: none;
+    color:white;
+    width:100%;
+    font-weight: 500;
+    letter-spacing: 1px;
+    box-sizing: border-box;
+    box-shadow: 0 4px 0 hsl(154, 59%, 51%);
+    cursor: pointer;
+}
+
+form > .btn > button:hover {
+  color: white; /* or any suitable hue/text color */
+  background-color:hsl(0, 100%, 74%);
+  box-shadow: none;
+}
+form > .btn {
+    padding-block:1em ;
+}
+form > .terms {
+    font-size:0.7em;
+    text-align: center;
+    color:hsl(246, 25%, 77%);
+    font-weight:500;
+}
+.terms-link{
+    color:hsl(0, 100%, 74%);
+    text-decoration: none;
+}
+
+.free > .trial-banner{
+    background-color:hsl(248, 32%, 49%);
+    padding-block:1em;
+    border-radius:7px;
+    padding-inline:2em;
+    /* box-shadow:0 6px 0 rgba(0,0,0,0.2); */
+    box-shadow: 0px 2px 6px rgba(0,0,0,0.6);
+    text-align: center;
+    color: white;
+    width: 108%;
+    max-width: 480px;
+    margin: 0 auto 1em auto;
+    border:none;
+}
+.free > .trial-banner > .banner-text {
+font-weight:700;
+}
+#congrats, 
+#passwordError,
+#emailError,
+#lastNameError,
+#firstNameError{
+    font-family: poppins, sans-serif;
+    text-align: left;
+    font-size:0.7em;
+    align-items:left;
+    justify-content: left;
+    /* padding-inline-start: 17em; */
+}
+#congrats{
+    padding-block:1.5em;
+}
+
+
+
+
+/* SMALL SCREENS*/
+ @media screen and (max-width:375px){
+    .form {
+        padding: 0.5em;
+        width: 100%;
+        box-sizing: border-box;
+        /* margin-inline-start: 0em; */
+    }
+    .description > h1 {
+        font-size: 1.4em;
+        margin-bottom: 0.5em;
+        line-height: 1.1;
+        text-align: center;
+    }
+    .description > h4 {
+        font-size: 0.7em;
+        margin-bottom: 1em;
+        text-align: center;
+        line-height: 1.4;
+    }
+    form {
+        max-width: 100%;
+        padding: 1.3em;
+        box-sizing: border-box;
+        border-radius: 7px;
+        /* box-shadow:0 6px 0 rgba(0,0,0,0.2); */
+        box-shadow: 0px 2px 6px rgba(0,0,0,0.08);
+    }
+    form > .terms {
+        text-align: center;
+        font-size: 0.5em;
+        padding:1.5em;
+        padding-top:0.5em;
+         color:hsl(246, 25%, 77%);
+    }
+    form > .firstName > input,
+    form > .lastName > input,
+    form > .emailAddress > input,
+    form > .password > input {
+        width: 100%;
+        min-width: 0;
+        height: 2.8em;
+        font-size: 0.85em;
+        margin-bottom: 0.8em;
+        padding-inline-start: 0.8em;
+        border-radius: 4px;
+    }
+    form > .firstName {
+    padding-block-end: 0.4em;
+}
+form > .lastName, .emailAddress, .password {
+    padding-block: 0.3em;
+}
+form > .password{
+    padding-block-end: 0em;
+}
+    form > .btn > button {
+        width: 100%;
+        font-size: 0.8em;
+        padding: 1em;
+        border-radius: 4px;
+        margin-top: 0.5em;
+    }
+    form > .btn{
+        padding-block-start: 0.3em;
+        padding-block-end:0.6em;
+    }
+    form > .btn > button:hover {
+  color: white; /* or any suitable hue/text color */
+  background-color:hsl(0, 100%, 74%);
+  box-shadow: none;
+}
+    .free > .trial-banner  {
+        max-width: 110%;
+        width:104%;
+        text-align: center;
+        font-size: 0.9em;
+        padding: 1em;
+        display: block;
+        margin: 0 auto 1em auto;
+        border-radius: 5px;
+        box-shadow: 0px 2px 6px rgba(0,0,0,0.08);
+    }
+    .free {
+        padding-block-end: 0.5em;
+        padding-inline-end: 0.5em;
+        width: 102.5%;
+        box-sizing: border-box;
+    }
+    img, svg {
+        max-width: 100%;
+        height: auto;
+        display: block;
+        margin: 0 auto;
+    }
+}
+
+
+/*MEDIUM SCREENS*/
+@media screen and (min-width:390px){
+    form{
+        width:89.2%;
+        /* padding:1.4em; */
+        padding:1.3em;
+    }
+}
+
+
+
+/*LAPTOP SCREENS */
+@media screen and (max-width: 768px) {
+    html, body {
+        background-image: url(images/bg-intro-mobile.png);
+        padding: 0;
+    }
+    section {
+        flex-direction: column;
+        align-items: center;
+        padding: 1.2em 0.5em;
+    }
+    section > .description {
+        padding: 0.5em 0.5em 1em 0.5em;
+        text-align: center;
+        max-width: 100%;
+    }
+    .description > h1 {
+        font-size: 2em;
+        line-height: 1.2;
+        padding: 0.5em;
+    }
+    .description > h4 {
+        font-size: 1em;
+        line-height: 1.5em;
+        padding: 0.5em;
+    }
+    section > .form {
+        padding: 0.5em;
+        max-width: 100%;
+    }
+    form {
+        max-width: 100%;
+        padding: 1em;
+    }
+    .free > .trial-banner {
+        padding: 1em;
+        max-width: 100%;
+        font-size: 1em;
+        width: 98%;
+    }
+    form > .btn > button {
+        font-size: 1em;
+        padding: 1em;
+    }
+}
+
+@media screen and (min-width:1024px){
+.form{
+margin-inline-start: 4.5em;
+}
+form{
+    width: 97%;
+}
+.free{
+    padding-block-end: 0.7em;
+    padding-block-start:1.3em;
+}
+.free > .trial-banner{
+    font-size:1em;
+}
+.description > h4{
+    font-size:1em
+}
+    form > .firstName > input,
+    form > .lastName > input,
+    form > .emailAddress > input,
+    form > .password > input {
+    font-size: 1em;
+    }
+    form > .btn >button{
+        font-size: 1.2em;
+    }
+}
